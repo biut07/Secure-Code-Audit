@@ -55,3 +55,7 @@ FIM
 [ALERTA] Violacao identificada na regra: REGRA_ACESSO_ADMIN
  -> Nivel: CRITICA | Acao requerida: REJEITAR
 ```
+## Autores
+
+Projeto desenvolvido em equipe:
+- **Bruna Izabel Uchechukwu Tony** — Desenvolvimento Back-end (construção do analisador léxico com JFlex e compilação das regras)
